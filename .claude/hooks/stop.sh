@@ -1,0 +1,1 @@
+(New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak("Hello World")
